@@ -1,0 +1,13 @@
+wasi-host-env/
+report/build/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.synctex(busy)
+*.bbl
+*.blg
+*.toc
+*.out
+*.DS_Store
